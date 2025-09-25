@@ -1,0 +1,45 @@
+{
+  "name": "course-management-api",
+  "version": "1.0.0",
+  "description": "A full-stack RESTful API for course and user management with JWT authentication, built with Node.js, Express.js, and MongoDB.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "jwt",
+    "authentication",
+    "rest-api",
+    "course-management",
+    "bcrypt",
+    "mongoose"
+  ],
+  "author": "MONOCODE-V <minamagdypro@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MONOCODE-V/course-management-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MONOCODE-V/course-management-api/issues"
+  },
+  "homepage": "https://github.com/MONOCODE-V/course-management-api#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
